@@ -10,6 +10,8 @@ Supports multiple translators and multi-threaded translation:
 - DeepL (official API)
 - DeeLX
 
+> **Prefer a website to a program?** [doc2x.com](https://doc2x.com) translates a PDF and gives back a PDF with the same pages: [research papers](https://doc2x.com/research-paper-translator), [scans](https://doc2x.com/translate-scanned-pdf) and [whole books of up to 700 pages](https://doc2x.com/translate-large-pdf). The free plan covers about 100 translated pages a month. Its accounts are separate from the Doc2X API key this program asks for.
+
 | Main Interface | LLM Settings | Multiple Translators |
 | ---------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------- |
 | Drag or click to import Markdown/PDF files, supports automatic dark mode switching | Detailed configuration for LLM, offering more customization | Supports multiple translators |
